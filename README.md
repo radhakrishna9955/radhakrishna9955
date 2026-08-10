@@ -103,12 +103,11 @@ Aditya College of Engineering & Technology
 
 ## 📫 Connect With Me
 
-**GitHub:**  
-https://github.com/radhakrishna9955
-
-**LinkedIn:**  
-Add your LinkedIn profile here
-
+- 💼 [LinkedIn](https://www.linkedin.com/in/radha-krishna-gandepalli-7291a738b/)
+- 🐙 [GitHub](https://github.com/radhakrishna9955)
+- 🧩 [LeetCode](https://leetcode.com/u/radhakrishna9955/)
+- 💻 [GeeksforGeeks](https://www.geeksforgeeks.org/profile/radhakrishna9955)
+- 🏆 [HackerRank](https://www.hackerrank.com/profile/radhakrishna9955)
 ---
 
 ⭐ Thanks for visiting my profile!
